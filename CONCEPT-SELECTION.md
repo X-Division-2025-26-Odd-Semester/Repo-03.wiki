@@ -10,4 +10,5 @@
 |Score (+)|| 11 | 11 | 33 | 24 | 22 |
 |Score (-)|| 28 | 22 |   | 9 | 11 |
 | Total || -17 | -11 | +33 | 15 | 11 |
+
 ![design 1](https://github.com/user-attachments/assets/16bf2888-3dd2-4d88-bf41-f9ecc02b5a4f)
